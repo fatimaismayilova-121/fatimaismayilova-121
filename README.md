@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Fatima 👋
+About Me
 
-<!--
-**fatimaismayilova-121/fatimaismayilova-121** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Junior Data Analyst with a background in Content Marketing and a strong interest in data analytics. I enjoy transforming raw data into meaningful insights through analysis, visualization, and reporting.
 
-Here are some ideas to get you started:
+Skills
+SQL
+Power BI
+Python (Pandas, NumPy, Matplotlib)
+Microsoft Excel
+Data Cleaning & Transformation
+Data Visualization
+Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Here you will find my portfolio projects in:
+
+SQL
+Power BI
+Python
+Excel
+Currently Learning
+Advanced SQL
+Data Modeling
+Microsoft Fabric
+Power BI Dashboard Development
+Contact
+Location: Baku, Azerbaijan
+LinkedIn: (add your LinkedIn profile link)
